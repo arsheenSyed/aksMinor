@@ -51,6 +51,7 @@ import TeamDetail7 from "./pages/team-7";
 import ApplicationForm from "./pages/ApplicationForm";
 import Clients from "./pages/Clients";
 import Sitemap from "./pages/FooterSiteMap";
+// import ScrollToTop from "./pages/ScrollToTop";
 
 // import Footer from "../Components/Footer";
 // import Footer1 from "../Components2/footer-1/footer-1";

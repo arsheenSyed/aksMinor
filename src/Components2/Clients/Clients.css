@@ -3,6 +3,34 @@
   margin-top: 40px;
 }
 
+/*  */
+
+
+
+.logo-slider-wrapper.client-logo-slider-wrapper .logo-img-wrapper{
+display: flex;
+justify-content: center;
+align-items: center;
+
+padding: 20px;
+}
+
+
+/*  */
+
+
+
+
+.first-logos-slider .logo-img-wrapper img{
+    max-width: 150px;
+    width: 100px;
+    height: 180px;
+    object-fit: contain;
+    transition: 0.3s;
+    margin-top: -40px;
+}
+
+
 /* Custom arrows */
 .custom-arrow {
   position: absolute;

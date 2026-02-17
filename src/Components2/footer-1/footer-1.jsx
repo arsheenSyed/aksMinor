@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faPhone, faCommentDots } from "@fortawesome/free-solid-svg-icons";
 
 import "./footer-1.css";
-
+// 
 const Footer1 = () => {
   return (
     <SectionContainer urclasses={"bg-blue"}>

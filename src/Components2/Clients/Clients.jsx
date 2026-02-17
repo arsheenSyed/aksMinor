@@ -2,7 +2,7 @@ import React from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-
+// 
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -79,7 +79,7 @@ const LogoSlider = () => {
           >
             {logos.map((logo, index) => (
               <SwiperSlide key={index}>
-                <div className="logo-card-awards">
+                <div className="logo-card-awards first-logos-slider">
                   <div className="logo-img-wrapper">
                     <img src={logo.img} alt={`logo-${index}`} />
                   </div>

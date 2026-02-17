@@ -1,6 +1,6 @@
 .sitemap-container {
   max-width: 800px;
-  margin: 60px auto;
+  margin: 0px auto;
   padding: 20px;
   font-family: "Montserrat", sans-serif;
   color: #191919;
@@ -49,3 +49,30 @@
 .sitemap-section ul li:hover {
   color: #07565c;
 }
+
+.expertise-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px 40px; /* row gap | column gap */
+  list-style-position: inside;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .expertise-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.sitemap-section h2 a,
+.expertise-list li a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sitemap-section h2 a:hover,
+.expertise-list li a:hover {
+  color:#9fb03a;
+}
+

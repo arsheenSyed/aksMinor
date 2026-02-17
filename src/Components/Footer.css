@@ -5,6 +5,7 @@
   font-family: "Segoe UI", sans-serif;
 }
 
+
 .footer-columns {
   display: flex;
   flex-wrap: wrap;
@@ -133,6 +134,7 @@
 .footer-3-links a {
   color: white;
   text-decoration: none;
+  font-size: 12px;
 }
 
 .footer-3-links a:hover {
@@ -146,4 +148,17 @@
     margin: 10px 0;
     text-align: center;
   }
+}
+
+@media (max-width: 420px) {
+  .footer-nav li {
+    font-size: 14px;
+  }
+
+  .footer-col .social-icons a{
+    font-size: 24px;
+
+  }
+
+
 }
